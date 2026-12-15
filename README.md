@@ -20,8 +20,8 @@ This Arduino Uno prototype accepts numbers and operators from a 4 × 4 keypad. A
 | Demonstration video | `demo.mp4` |
 | Setup and operating instructions | `README.md` |
 
-- Arduino IDE. [Enter the version used.]
-- Arduino AVR Boards package. [Enter the version used.]
+- Arduino IDE.
+- Arduino AVR Boards package. 
 - [Use the final sketch’s `#include` statements to list the required libraries, versions, and installation steps. Update the suggested paths to match the files in the repository.]
 
 ## Setup and operation
