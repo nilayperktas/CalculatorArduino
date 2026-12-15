@@ -1,38 +1,33 @@
 # Arduino Calculator
 
-This Arduino Uno prototype accepts numbers and operators from a 4 × 4 keypad. A 16 × 2 character LCD displays the expression and its result or an error message.
+A breadboard calculator built for the Microprocessors and Microcontrollers course. A 4 × 4 keypad accepts numbers and operators, an Uno R3-compatible board performs the calculation, and a 16 × 2 character LCD displays the expression and its result on separate rows.
 
 ## Hardware
 
-- Arduino Uno and USB data cable
-- 4 × 4 keypad
-- 16 × 2 character LCD without an I²C module
-- Potentiometer and 220 Ω resistor
-- Breadboard and jumper wires
-
-## Project files and dependencies
-
-| Contents | Suggested path |
+| Component | Specification |
 | --- | --- |
-| Arduino source code | `ArduinoCalculator/ArduinoCalculator.ino` |
-| Circuit schematic and Arduino pin assignments | `hardware/` |
-| Project report | `Arduino_Calculator_Report.docx` |
-| Demonstration video | `demo.mp4` |
-| Setup and operating instructions | `README.md` |
+| Microcontroller board | SANEC Arduino-compatible Uno R3 |
+| Display | Alkatronik 1602A blue 16 × 2 character LCD, without an I²C backpack |
+| Keypad | 4 × 4 matrix keypad |
+| Contrast control | SANEC 10 kΩ potentiometer with a 15 mm shaft |
+| Resistor | 220 Ω |
+| Prototyping board | Solderless breadboard |
+| Jumper wires | SANEC male-to-male jumper wires |
+| Pin headers | SANEC 1 × 40 male header strip |
+| USB connection | USB data cable |
 
-- Arduino IDE.
-- Arduino AVR Boards package. 
-- [Use the final sketch’s `#include` statements to list the required libraries, versions, and installation steps. Update the suggested paths to match the files in the repository.]
+## Software and setup
 
-## Setup and operation
+The calculator runs a C++ sketch on an Arduino Uno-compatible board. The Arduino IDE and the **Arduino AVR Boards** package provide the tools to build and upload the sketch.
 
-1. Connect the keypad, LCD, and supporting components according to the schematic and pin assignments in `hardware/`.
-2. Connect the Arduino Uno to the computer with a USB data cable. Open `ArduinoCalculator/ArduinoCalculator.ino` in the Arduino IDE.
-3. Install the required libraries. Select **Arduino Uno** as the board and select the serial port for the connected board. Verify the sketch and upload it to the Arduino.
-4. Enter the first number, the operator, and the second number on the keypad. [Identify the key used to display the result and the clear key, if available.]
+The source sketch and wiring diagram are pending. Once they are available, use the diagram to connect the keypad and LCD, then open the `.ino` file in the Arduino IDE. Install any libraries required by the sketch, select **Arduino Uno** and the port for the connected board, and use **Verify** followed by **Upload**.
 
-## Demonstration examples
+## Demonstration
 
-- Enter `55 − 88`. The second row of the LCD shows `−33`.
-- Enter `0 ÷ 0`. The second row of the LCD shows `Error`.
+Enter the first number, select an operator, and enter the second number. When the calculation is submitted, the LCD shows the expression on the first row and the result or error message on the second row.
+
+| Input | Observed LCD output |
+| --- | --- |
+| `55 − 88` | `−33` |
+| `0 ÷ 0` | `Error` |
 
