@@ -1,6 +1,16 @@
-# Smart Calculator
+# Arduino Smart Calculator | Embedded Systems
 
 A menu-driven calculator built for the Microprocessors and Microcontrollers course. An Arduino Uno R3-compatible board reads a 4 × 4 keypad and displays prompts and results on a 16 × 2 character LCD. The calculator supports arithmetic, scientific functions, number-base conversion, and persistent calculation history.
+
+**Project type:** Academic team prototype · **Status:** Working hardware demonstration
+
+**Tools:** Arduino Uno R3-compatible board, Arduino IDE, LiquidCrystal, Keypad, EEPROM
+
+## Project highlights
+
+- Matrix keypad input and 16 × 2 LCD output via a 4-bit parallel interface.
+- Basic and scientific calculator modes, binary/decimal/hexadecimal conversion, and persistent history.
+- Circuit assembly, functional testing, and hardware documentation.
 
 ## Hardware
 
@@ -74,3 +84,9 @@ For **HEX input** in Prog mode, tap `+`, `-`, `*`, and `/` to enter `A`, `B`, `C
 | Basic: `0 / 0` | `Divide by zero` |
 | Science: square root of `9` | `= 3` |
 | Prog: convert DEC `255` | BIN `11111111`, then HEX `FF` |
+
+## Project documentation
+
+- [Arduino sketch](SmartCalculator/SmartCalculator.ino)
+- [Hardware design](hardware/Smart_Calculator_Hardware_Design.pdf)
+- `Smart_Calculator_Report.pdf` — academic report
