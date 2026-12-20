@@ -271,7 +271,7 @@ void programKey(char k, bool held) {
   }
   if (!digit) return;
   byte d = digit <= '9' ? digit - '0' : digit - 'A' + 10;
-  if (d >= sourceBase) { line(0, "Invalid digit"); return; }
+  if (d >= sourceBase) { line(0, "error"); return; }
   byte n = strlen(progInput);
   if (n >= 16 || progValue > (65535UL - d) / sourceBase) { line(0, "Max 65535 DEC"); return; }
   progValue = progValue * sourceBase + d;
